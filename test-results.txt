@@ -1,0 +1,33 @@
+PASS Role restriction: buyer cannot approve own intake
+PASS Intake submission, return, resubmit and approval
+PASS Insufficient budget returns to requirements; sufficient budget advances
+PASS RFx rejects unqualified supplier; publishes to qualified vendors
+PASS RFx cannot close without quote; uninvited supplier blocked
+PASS Two supplier quotes; revision updates rather than duplicates; close
+PASS Weighted scoring validates 100% and deterministically ranks vendor
+PASS Award return and reevaluation then authorization
+PASS Contract negotiation counterproposal, versioning and acceptance
+PASS Contract requires both signature references before PO
+PASS PO issuance, supplier return, revision and acknowledgement
+PASS Partial/damaged delivery holds balance and prevents invoice; full accepted receipt advances
+PASS Invoice registration and mismatch blocks payment
+PASS Correct invoice, register, re-match, approval
+PASS Payment hold and release only after approved match
+PASS ERP reconciliation mismatch holds; exact amount closes
+PASS Supplier qualification return, resubmit, approve
+PASS S2C contract ends at execution, then explicit release into S2P
+PASS All 13 stage metadata, seeded scenarios and audit trace
+19 workflow checks passed.
+PASS Administrator role navigation + route access
+PASS Requester role navigation + route access
+PASS Manager role navigation + route access
+PASS Procurement role navigation + route access
+PASS Supplier role navigation + route access
+PASS Legal role navigation + route access
+PASS Receiving role navigation + route access
+PASS Finance / AP role navigation + route access
+PASS Treasury role navigation + route access
+PASS administrator full 13-stage overview, only authorized operational links
+PASS all actionable demo stages have role permission
+PASS role switch returns to new dashboard
+PASS 1053 role/route checks (652 unauthorized blocked; 401 authorized pages), 14274 visible-link checks; DOM stub, no live browser layout
